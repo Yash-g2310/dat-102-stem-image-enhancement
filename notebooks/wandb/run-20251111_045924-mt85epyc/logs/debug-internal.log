@@ -1,0 +1,36 @@
+{"time":"2025-11-11T04:59:29.1539351+05:30","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2025-11-11T04:59:29.1539351+05:30","level":"INFO","msg":"created symlink","path":"c:\\Users\\Yash Gupta\\OneDrive\\Desktop\\dat-102\\proj\\notebooks\\wandb\\run-20251111_045924-mt85epyc\\logs\\debug-core.log"}
+{"time":"2025-11-11T04:59:29.2668885+05:30","level":"INFO","msg":"created new stream","id":"mt85epyc"}
+{"time":"2025-11-11T04:59:29.2668885+05:30","level":"INFO","msg":"stream: started","id":"mt85epyc"}
+{"time":"2025-11-11T04:59:29.2668885+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"mt85epyc"}
+{"time":"2025-11-11T04:59:29.2668885+05:30","level":"INFO","msg":"sender: started","stream_id":"mt85epyc"}
+{"time":"2025-11-11T04:59:29.2668885+05:30","level":"INFO","msg":"handler: started","stream_id":"mt85epyc"}
+{"time":"2025-11-11T04:59:29.773566+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-11-11T04:59:31.1843555+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T04:59:31.2306389+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:17.9224823+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:19.9656546+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:20.0321134+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:21.915289+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:31.5049247+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:31.5414324+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:32.2784678+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:32.2939691+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:32.8646676+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:32.8799187+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:33.6398702+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:33.6701997+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:34.7719176+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:00:34.8400707+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:00:34.8610882+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-11-11T05:00:34.8615944+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-11-11T05:00:35.5178907+05:30","level":"WARN","msg":"No job ingredients found, not creating job artifact"}
+{"time":"2025-11-11T05:00:35.5178907+05:30","level":"WARN","msg":"No source type found, not creating job artifact"}
+{"time":"2025-11-11T05:00:35.5178907+05:30","level":"INFO","msg":"sender: sendDefer: no job artifact to save"}
+{"time":"2025-11-11T05:00:35.8694141+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading wandb-summary.json","runtime_seconds":0.3485523,"progress":"25B/25B"}],"total_operations":1}}
+{"time":"2025-11-11T05:00:37.5718957+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-11T05:00:39.0144109+05:30","level":"INFO","msg":"stream: closing","id":"mt85epyc"}
+{"time":"2025-11-11T05:00:39.0144109+05:30","level":"INFO","msg":"handler: closed","stream_id":"mt85epyc"}
+{"time":"2025-11-11T05:00:39.0144109+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":"mt85epyc"}
+{"time":"2025-11-11T05:00:39.0144109+05:30","level":"INFO","msg":"sender: closed","stream_id":"mt85epyc"}
+{"time":"2025-11-11T05:00:39.0144109+05:30","level":"INFO","msg":"stream: closed","id":"mt85epyc"}

@@ -1,0 +1,38 @@
+{
+  "os":  "Windows-10-10.0.26100-SP0",
+  "python":  "3.11.9",
+  "startedAt":  "2025-11-10T23:44:02.637315Z",
+  "program":  "c:\\Users\\Yash Gupta\\OneDrive\\Desktop\\dat-102\\proj\\notebooks\\stem_enhancement_pipeline.ipynb",
+  "email":  "yg351124@gmail.com",
+  "root":  "c:\\Users\\Yash Gupta\\OneDrive\\Desktop\\dat-102\\proj\\notebooks",
+  "host":  "LAPTOP-EQHHDRTF",
+  "username":  "Yash Gupta",
+  "executable":  "c:\\Users\\Yash Gupta\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "codePathLocal":  "stem_enhancement_pipeline.ipynb",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "509721178112",
+      "used":  "418566340608"
+    }
+  },
+  "memory":  {
+    "total":  "25439199232"
+  },
+  "cpu":  {
+    "count":  8,
+    "countLogical":  16
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal":  "8585740288",
+      "cudaCores":  3072,
+      "architecture":  "Ada"
+    }
+  ],
+  "cudaVersion":  "12.9"
+}

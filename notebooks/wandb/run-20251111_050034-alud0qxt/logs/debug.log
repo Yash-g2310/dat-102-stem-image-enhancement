@@ -1,0 +1,60 @@
+2025-11-11 05:00:34,856 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Current SDK version is 0.18.7
+2025-11-11 05:00:34,856 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Configure stats pid to 26400
+2025-11-11 05:00:34,856 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Loading settings from C:\Users\Yash Gupta\.config\wandb\settings
+2025-11-11 05:00:34,856 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Loading settings from c:\Users\Yash Gupta\OneDrive\Desktop\dat-102\proj\notebooks\wandb\settings
+2025-11-11 05:00:34,856 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2025-11-11 05:00:34,856 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Applying login settings: {}
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_init.py:_log_setup():533] Logging user logs to c:\Users\Yash Gupta\OneDrive\Desktop\dat-102\proj\notebooks\wandb\run-20251111_050034-alud0qxt\logs\debug.log
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_init.py:_log_setup():534] Logging internal logs to c:\Users\Yash Gupta\OneDrive\Desktop\dat-102\proj\notebooks\wandb\run-20251111_050034-alud0qxt\logs\debug-internal.log
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_init.py:init():619] calling init triggers
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_init.py:init():626] wandb.init called with sweep_config: {}
+config: {'architecture': 'SFIN-U-Net + RHAG', 'dataset': 'TEM-ImageNet-v1.3', 'dataset_fraction': 0.4, 'train_val_split': 0.8, 'effective_train_pct': 32.00000000000001, 'effective_val_pct': 7.999999999999999, 'epochs': 50, 'batch_size': 4, 'learning_rate': 2e-05, 'optimizer': 'Adam', 'scheduler': 'CosineAnnealingLR', 'loss': 'Multi-Stage (5 components)', 'model_params': '48 base_channels, 2 RHAG blocks', 'mixed_precision': True, 'gradient_clip': 1.0}
+2025-11-11 05:00:34,857 INFO    MainThread:26400 [wandb_init.py:init():644] re-initializing run, found existing run on stack: mt85epyc
+2025-11-11 05:00:34,858 INFO    MainThread:26400 [wandb_run.py:_finish():2155] finishing run yg351124-iit-roorkee/stem-enhancement/mt85epyc
+2025-11-11 05:00:34,859 ERROR   MainThread:26400 [jupyter.py:save_history():451] Run pip install nbformat to save notebook history
+2025-11-11 05:00:34,859 INFO    MainThread:26400 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2025-11-11 05:00:34,859 INFO    MainThread:26400 [wandb_init.py:_jupyter_teardown():461] cleaning up jupyter logic
+2025-11-11 05:00:34,859 INFO    MainThread:26400 [wandb_run.py:_atexit_cleanup():2420] got exitcode: 0
+2025-11-11 05:00:34,859 INFO    MainThread:26400 [wandb_run.py:_restore():2402] restore
+2025-11-11 05:00:34,859 INFO    MainThread:26400 [wandb_run.py:_restore():2408] restore done
+2025-11-11 05:00:39,003 INFO    MainThread:26400 [wandb_run.py:_footer_history_summary_info():3960] rendering history
+2025-11-11 05:00:39,003 INFO    MainThread:26400 [wandb_run.py:_footer_history_summary_info():3992] rendering summary
+2025-11-11 05:00:39,004 INFO    MainThread:26400 [wandb_run.py:_footer_sync_info():3921] logging synced files
+2025-11-11 05:00:39,014 INFO    MainThread:26400 [wandb_init.py:init():669] starting backend
+2025-11-11 05:00:39,014 INFO    MainThread:26400 [wandb_init.py:init():673] sending inform_init request
+2025-11-11 05:00:39,016 INFO    MainThread:26400 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn, using: spawn
+2025-11-11 05:00:39,018 INFO    MainThread:26400 [wandb_init.py:init():686] backend started and connected
+2025-11-11 05:00:39,026 INFO    MainThread:26400 [wandb_run.py:_label_probe_notebook():1339] probe notebook
+2025-11-11 05:00:39,048 INFO    MainThread:26400 [wandb_run.py:_label_probe_notebook():1349] Unable to probe notebook: 'charmap' codec can't decode byte 0x8f in position 2444: character maps to <undefined>
+2025-11-11 05:00:39,049 INFO    MainThread:26400 [wandb_init.py:init():781] updated telemetry
+2025-11-11 05:00:39,052 INFO    MainThread:26400 [wandb_init.py:init():814] communicating run to backend with 90.0 second timeout
+2025-11-11 05:00:39,767 INFO    MainThread:26400 [wandb_init.py:init():867] starting run threads in backend
+2025-11-11 05:00:39,928 INFO    MainThread:26400 [wandb_run.py:_console_start():2456] atexit reg
+2025-11-11 05:00:39,928 INFO    MainThread:26400 [wandb_run.py:_redirect():2305] redirect: wrap_raw
+2025-11-11 05:00:39,928 INFO    MainThread:26400 [wandb_run.py:_redirect():2370] Wrapping output streams.
+2025-11-11 05:00:39,928 INFO    MainThread:26400 [wandb_run.py:_redirect():2395] Redirects installed.
+2025-11-11 05:00:39,928 INFO    MainThread:26400 [wandb_init.py:init():911] run started, returning control to user process
+2025-11-11 05:01:10,105 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Current SDK version is 0.18.7
+2025-11-11 05:01:10,105 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Configure stats pid to 26400
+2025-11-11 05:01:10,105 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Loading settings from C:\Users\Yash Gupta\.config\wandb\settings
+2025-11-11 05:01:10,105 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Loading settings from c:\Users\Yash Gupta\OneDrive\Desktop\dat-102\proj\notebooks\wandb\settings
+2025-11-11 05:01:10,105 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_setup.py:_flush():79] Applying login settings: {}
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_init.py:_log_setup():533] Logging user logs to c:\Users\Yash Gupta\OneDrive\Desktop\dat-102\proj\notebooks\wandb\run-20251111_050110-zjprnro8\logs\debug.log
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_init.py:_log_setup():534] Logging internal logs to c:\Users\Yash Gupta\OneDrive\Desktop\dat-102\proj\notebooks\wandb\run-20251111_050110-zjprnro8\logs\debug-internal.log
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_init.py:_jupyter_setup():479] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x000001E54A831D50>
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_init.py:init():619] calling init triggers
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_init.py:init():626] wandb.init called with sweep_config: {}
+config: {'architecture': 'SFIN-U-Net + RHAG', 'dataset': 'TEM-ImageNet-v1.3', 'dataset_fraction': 0.4, 'train_val_split': 0.8, 'effective_train_pct': 32.00000000000001, 'effective_val_pct': 7.999999999999999, 'epochs': 50, 'batch_size': 4, 'learning_rate': 2e-05, 'optimizer': 'Adam', 'scheduler': 'CosineAnnealingLR', 'loss': 'Multi-Stage (5 components)', 'model_params': '48 base_channels, 2 RHAG blocks', 'mixed_precision': True, 'gradient_clip': 1.0}
+2025-11-11 05:01:10,106 INFO    MainThread:26400 [wandb_init.py:init():644] re-initializing run, found existing run on stack: alud0qxt
+2025-11-11 05:01:10,108 INFO    MainThread:26400 [wandb_run.py:_finish():2155] finishing run yg351124-iit-roorkee/stem-enhancement/alud0qxt
+2025-11-11 05:01:10,108 INFO    MainThread:26400 [wandb_run.py:_atexit_cleanup():2420] got exitcode: 0
+2025-11-11 05:01:10,108 INFO    MainThread:26400 [wandb_run.py:_restore():2402] restore
+2025-11-11 05:01:10,109 INFO    MainThread:26400 [wandb_run.py:_restore():2408] restore done
+2025-11-11 05:01:14,090 INFO    MainThread:26400 [wandb_run.py:_footer_history_summary_info():3960] rendering history
+2025-11-11 05:01:14,090 INFO    MainThread:26400 [wandb_run.py:_footer_history_summary_info():3992] rendering summary
+2025-11-11 05:01:14,098 INFO    MainThread:26400 [wandb_run.py:_footer_sync_info():3921] logging synced files

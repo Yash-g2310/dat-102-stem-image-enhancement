@@ -1,0 +1,28 @@
+{"time":"2025-11-11T05:14:02.6394728+05:30","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2025-11-11T05:14:02.6394728+05:30","level":"INFO","msg":"created symlink","path":"c:\\Users\\Yash Gupta\\OneDrive\\Desktop\\dat-102\\proj\\notebooks\\wandb\\run-20251111_051402-33kvkh14\\logs\\debug-core.log"}
+{"time":"2025-11-11T05:14:02.7561431+05:30","level":"INFO","msg":"created new stream","id":"33kvkh14"}
+{"time":"2025-11-11T05:14:02.7561431+05:30","level":"INFO","msg":"stream: started","id":"33kvkh14"}
+{"time":"2025-11-11T05:14:02.7561431+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"33kvkh14"}
+{"time":"2025-11-11T05:14:02.7561431+05:30","level":"INFO","msg":"handler: started","stream_id":"33kvkh14"}
+{"time":"2025-11-11T05:14:02.7561431+05:30","level":"INFO","msg":"sender: started","stream_id":"33kvkh14"}
+{"time":"2025-11-11T05:14:03.3314705+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-11-11T05:14:04.7300813+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:14:09.9235956+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:23:22.8346469+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 10.81.41.45:59921->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:23:25.4395296+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/yg351124-iit-roorkee/stem-enhancement/33kvkh14/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:29:01.936913+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/yg351124-iit-roorkee/stem-enhancement/33kvkh14/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:29:08.0559545+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 10.81.41.45:51379->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:29:25.3607547+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/yg351124-iit-roorkee/stem-enhancement/33kvkh14/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:29:31.1596043+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T11:30:16.6331051+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T11:30:25.8777434+05:30","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/yg351124-iit-roorkee/stem-enhancement/33kvkh14/file_stream"}
+{"time":"2025-11-11T11:30:49.017575+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T11:31:23.6270242+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2025-11-11T11:31:23.7123785+05:30","level":"ERROR","msg":"filestream: json decode error: EOF"}
+{"time":"2025-11-11T11:32:02.0645143+05:30","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/yg351124-iit-roorkee/stem-enhancement/33kvkh14/file_stream"}
+{"time":"2025-11-11T11:32:02.6902677+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T12:06:39.4160864+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T12:08:14.9169842+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T12:08:14.9732683+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T12:15:03.7702239+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T12:15:04.1858508+05:30","level":"INFO","msg":"Pausing system monitor"}

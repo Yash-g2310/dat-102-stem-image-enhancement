@@ -1,0 +1,96 @@
+# STEM Enhancement Training Configuration
+
+# ====================
+# Data Configuration
+# ====================
+data:
+  root: "datasets/TEM-ImageNet-v1.3"
+  patch_size: 256
+  batch_size: 2  # For 8GB GPU (RTX 4060)
+  num_workers: 0  # Set to 0 for Windows, 4+ for Linux
+  train_ratio: 0.8
+  seed: 42
+
+# ====================
+# Model Configuration
+# ====================
+model:
+  in_channels: 1  # Grayscale STEM images
+  out_channels: 1
+  base_channels: 64  # [64, 128, 256, 512]
+  num_sfin_blocks: 2  # Per level
+  num_rhag_blocks: 3  # In bottleneck
+  window_size: 8  # For window attention
+
+# ====================
+# Loss Configuration
+# ====================
+loss:
+  weights:
+    bottleneck: 0.2    # MSE loss at bottleneck
+    decoder: 0.3       # L1 loss at decoder output
+    final: 0.3         # L1 loss at final output
+    perceptual: 0.1    # VGG16 perceptual loss
+    frequency: 0.1     # FFT frequency loss
+  use_perceptual: true
+  use_frequency: true
+
+# ====================
+# Optimizer Configuration
+# ====================
+optimizer:
+  type: "Adam"
+  learning_rate: 0.0001  # 1e-4
+  betas: [0.9, 0.999]
+  weight_decay: 0.0
+  eps: 1.0e-8
+
+# ====================
+# Scheduler Configuration
+# ====================
+scheduler:
+  type: "CosineAnnealingLR"
+  T_max: 100  # Same as epochs
+  eta_min: 0.000001  # 1e-6
+
+# ====================
+# Training Configuration
+# ====================
+training:
+  epochs: 100
+  use_amp: true  # Mixed precision (FP16)
+  gradient_clip: null  # Optional: 1.0
+  patience: 20  # Early stopping patience
+  save_every: 10  # Save checkpoint every N epochs
+  
+# ====================
+# Paths
+# ====================
+paths:
+  checkpoint_dir: "weights/checkpoints"
+  log_dir: "logs"
+  results_dir: "results"
+
+# ====================
+# Target Metrics
+# ====================
+targets:
+  psnr: 33.0  # dB
+  ssim: 0.88
+  snr_improvement: [5.0, 12.0]  # dB range
+
+# ====================
+# Hardware
+# ====================
+hardware:
+  device: "cuda"  # or "cpu"
+  gpu_id: 0
+
+# ====================
+# Notes
+# ====================
+# - Batch size 2 is optimal for 8GB GPU with this model (84M params)
+# - Mixed precision (FP16) reduces memory by ~40%
+# - num_workers=0 for Windows (multiprocessing issues), 4+ for Linux
+# - Total training time: ~2-4 hours on RTX 4060
+# - Expected memory usage: ~6-7 GB per batch

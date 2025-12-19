@@ -1,0 +1,13 @@
+{"time":"2025-11-11T05:01:14.1065156+05:30","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2025-11-11T05:01:14.1065156+05:30","level":"INFO","msg":"created symlink","path":"c:\\Users\\Yash Gupta\\OneDrive\\Desktop\\dat-102\\proj\\notebooks\\wandb\\run-20251111_050110-zjprnro8\\logs\\debug-core.log"}
+{"time":"2025-11-11T05:01:14.2200545+05:30","level":"INFO","msg":"created new stream","id":"zjprnro8"}
+{"time":"2025-11-11T05:01:14.2200545+05:30","level":"INFO","msg":"stream: started","id":"zjprnro8"}
+{"time":"2025-11-11T05:01:14.2200545+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"zjprnro8"}
+{"time":"2025-11-11T05:01:14.2200545+05:30","level":"INFO","msg":"sender: started","stream_id":"zjprnro8"}
+{"time":"2025-11-11T05:01:14.2200545+05:30","level":"INFO","msg":"handler: started","stream_id":"zjprnro8"}
+{"time":"2025-11-11T05:01:14.8033179+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-11-11T05:01:16.1519251+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-11T05:01:16.1848212+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-11T05:04:19.1843322+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 10.81.41.45:65471->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:04:21.726379+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/yg351124-iit-roorkee/stem-enhancement/zjprnro8/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-11-11T05:12:54.3624819+05:30","level":"INFO","msg":"Pausing system monitor"}

@@ -1,0 +1,21 @@
+✅ wandb initialized: run_20251111_123417
+   Dashboard: https://wandb.ai/yg351124-iit-roorkee/stem-enhancement/runs/fvxdocfi
+======================================================================
+
+📊 Dataset Configuration:
+   Total images: 14364
+   Using: 5745 (40% of total)
+   Train: 4596 (32.0% of total)
+   Val: 1149 (8.0% of total)
+✅ Custom TEM dataset: 4596 images, augment=True
+✅ Custom TEM dataset: 1149 images, augment=False
+
+✅ Dataloaders created:
+   Train batches: 1149 (batch_size=4)
+   Val batches: 288 (batch_size=4)
+   Estimated time: ~5-7 min/epoch | Total: ~4-6 hours for 50 epochs
+
+✅ Model: 44.6M params | FP16: ~85MB
+✅ Loss: Perceptual weight 0.02 (prevents gradient explosion)
+✅ Checkpoints: checkpoints\run_20251111_123420
+======================================================================

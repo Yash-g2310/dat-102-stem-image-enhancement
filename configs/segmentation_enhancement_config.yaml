@@ -1,0 +1,141 @@
+# Task 2: Segmentation-Specific Enhancement Training Configuration
+# This trains a model to denoise raw STEM images for better atomic segmentation
+# Input: image/ (raw noisy STEM) → Output: noNoise/ (clean STEM)
+
+# ====================
+# Data Configuration
+# ====================
+data:
+  root: "datasets/TEM-ImageNet-v1.3"
+  input_dir: "image"  # Raw noisy STEM images
+  target_dir: "noNoise"  # Clean STEM images (denoised)
+  patch_size: 256
+  batch_size: 2  # For 8GB GPU (RTX 4060)
+  num_workers: 0  # Set to 0 for Windows, 4+ for Linux
+  train_ratio: 0.8
+  seed: 42
+  max_samples: 3000  # Use subset for faster training (full dataset: 14364)
+
+# ====================
+# Model Configuration
+# ====================
+model:
+  in_channels: 1  # Grayscale STEM images
+  out_channels: 1
+  base_channels: 48  # SAME as Task 1 for 100% weight transfer
+  num_sfin_blocks: 2  # Per level
+  num_rhag_blocks: 2  # SAME as Task 1 for 100% weight transfer
+  window_size: 8  # For window attention
+
+# ====================
+# Loss Configuration
+# ====================
+loss:
+  weights:
+    bottleneck: 0.2    # MSE loss at bottleneck (coarse structure)
+    decoder: 0.3       # L1 loss at decoder output (pixel accuracy)
+    final: 0.3         # L1 loss at final output (pixel accuracy)
+    perceptual: 0.15   # VGG loss - KEEPS structure/edges for segmentation
+    frequency: 0.05    # FFT loss - preserves atomic lattice periodicity
+  use_perceptual: true   # ENABLED - preserves structures for segmentation
+  use_frequency: true    # ENABLED - preserves periodic atomic patterns
+
+# ====================
+# Optimizer Configuration
+# ====================
+optimizer:
+  type: "Adam"
+  learning_rate: 0.0001  # 1e-4
+  betas: [0.9, 0.999]
+  weight_decay: 0.0
+  eps: 1.0e-8
+
+# ====================
+# Scheduler Configuration
+# ====================
+scheduler:
+  type: "CosineAnnealingLR"
+  T_max: 20  # Reduced to 20 epochs for faster training
+  eta_min: 0.000001  # 1e-6
+
+# ====================
+# Training Configuration
+# ====================
+training:
+  epochs: 20  # Reduced from 100 for faster training
+  use_amp: true  # Mixed precision (FP16)
+  gradient_clip: null  # Optional: 1.0
+  patience: 10  # Early stopping patience (reduced)
+  save_every: 5  # Save checkpoint every N epochs
+  
+# ====================
+# Paths
+# ====================
+paths:
+  checkpoint_dir: "notebooks/checkpoints"  # Changed to notebooks/checkpoints
+  log_dir: "logs"
+  results_dir: "results"
+
+# ====================
+# Target Metrics (for denoising)
+# ====================
+targets:
+  psnr: 30.0  # dB (lower than super-res task, but sufficient for segmentation)
+  ssim: 0.85
+  snr_improvement: [3.0, 8.0]  # dB range (denoising, not super-res)
+
+# ====================
+# Hardware
+# ====================
+hardware:
+  device: "cuda"  # or "cpu"
+  gpu_id: 0
+
+# ====================
+# Task-Specific Notes
+# ====================
+# TASK 2: Segmentation-Specific Enhancement
+# 
+# Purpose:
+#   Train model to denoise raw STEM images for better atomic segmentation
+#   This model will be used in Task 3 for the segmentation comparison
+#
+# Training Data:
+#   Input: image/ (raw noisy STEM)
+#   Target: noNoise/ (clean denoised STEM)
+#   Dataset size: 3000 images (subset for faster training)
+#
+# Key Differences from Task 1:
+#   1. Different training data (image → noNoise vs noNoise → super-res)
+#   2. Denoising task (not super-resolution)
+#   3. KEEPS perceptual/frequency loss (preserves structures for segmentation)
+#   4. SAME model architecture (base_channels=48, 2 RHAG blocks) for ~99% weight transfer
+#   5. Faster training (20 epochs, 3000 samples, may converge in 5-10 epochs)
+#   6. Transfer learning from Task 1 weights (44.58M params → 44.56M params, nearly identical)
+#
+# Loss Function Rationale:
+#   - Perceptual (0.15): Preserves high-level structures (atomic columns, edges)
+#   - Frequency (0.05): Preserves periodic lattice patterns
+#   - These are CRITICAL for segmentation preprocessing
+#   - MSE/L1 alone can produce blurry outputs that hurt segmentation
+#
+# Transfer Learning:
+#   - Initializes from Task 1 weights (33.7 dB PSNR on super-res)
+#   - Same architecture, different task = faster convergence
+#   - Expected benefit: +2-3 dB PSNR, faster training
+#
+# Expected Training Time:
+#   - ~10-15 minutes on RTX 4060 (with 3000 samples + ~99% weight transfer)
+#   - Batch size 2, will likely converge in 5-10 epochs (early stopping)
+#   - Memory usage: ~5-6 GB (same as Task 1)
+#
+# Expected Results:
+#   - PSNR: 34-36 dB (with transfer learning from Task 1's 33.7 dB)
+#   - SSIM: 0.87-0.91
+#   - Should improve segmentation Dice by +2-5%
+#   - Convergence: Much faster due to near-perfect initialization (44.58M → 44.56M)
+#
+# Next Steps After Training:
+#   1. Copy trained model to: saved_params/task2_segmentation_enhancement.pth
+#   2. Update Task 3 (atomic_segmentation) to use this model
+#   3. Compare WITH vs WITHOUT enhancement

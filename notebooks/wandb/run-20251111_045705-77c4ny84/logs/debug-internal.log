@@ -1,0 +1,20 @@
+{"time":"2025-11-11T04:57:09.8810052+05:30","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2025-11-11T04:57:09.8810052+05:30","level":"INFO","msg":"created symlink","path":"c:\\Users\\Yash Gupta\\OneDrive\\Desktop\\dat-102\\proj\\notebooks\\wandb\\run-20251111_045705-77c4ny84\\logs\\debug-core.log"}
+{"time":"2025-11-11T04:57:09.9939094+05:30","level":"INFO","msg":"created new stream","id":"77c4ny84"}
+{"time":"2025-11-11T04:57:09.9939094+05:30","level":"INFO","msg":"stream: started","id":"77c4ny84"}
+{"time":"2025-11-11T04:57:09.9939094+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"77c4ny84"}
+{"time":"2025-11-11T04:57:09.9939094+05:30","level":"INFO","msg":"handler: started","stream_id":"77c4ny84"}
+{"time":"2025-11-11T04:57:09.9939094+05:30","level":"INFO","msg":"sender: started","stream_id":"77c4ny84"}
+{"time":"2025-11-11T04:57:10.467659+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-11-11T04:58:18.7866214+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-11-11T04:58:18.7871263+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-11-11T04:58:19.4987378+05:30","level":"WARN","msg":"No job ingredients found, not creating job artifact"}
+{"time":"2025-11-11T04:58:19.4987378+05:30","level":"WARN","msg":"No source type found, not creating job artifact"}
+{"time":"2025-11-11T04:58:19.4987378+05:30","level":"INFO","msg":"sender: sendDefer: no job artifact to save"}
+{"time":"2025-11-11T04:58:19.787178+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading wandb-summary.json","runtime_seconds":0.2982464,"progress":"25B/25B"}],"total_operations":1}}
+{"time":"2025-11-11T04:58:21.525759+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-11T04:58:22.9119459+05:30","level":"INFO","msg":"stream: closing","id":"77c4ny84"}
+{"time":"2025-11-11T04:58:22.9119459+05:30","level":"INFO","msg":"handler: closed","stream_id":"77c4ny84"}
+{"time":"2025-11-11T04:58:22.9119459+05:30","level":"INFO","msg":"sender: closed","stream_id":"77c4ny84"}
+{"time":"2025-11-11T04:58:22.9119459+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":"77c4ny84"}
+{"time":"2025-11-11T04:58:22.9119459+05:30","level":"INFO","msg":"stream: closed","id":"77c4ny84"}
